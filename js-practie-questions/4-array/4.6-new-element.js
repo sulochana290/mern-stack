@@ -1,6 +1,6 @@
 let courses = ["mern", "python", "qa"];
-courses.push("devops");
-courses.push("data-science");
+courses[3]="devops";
+courses[4]="data-science";
 
 console.log(courses);
 // TODO: what if we want to add two more courses here.  devops and  data-science here
